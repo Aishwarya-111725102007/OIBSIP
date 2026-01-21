@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "0fc5c2acb3002119a611337b7c23119d"
+API_KEY = "1234567890abcdef1234567890abcdef"
 BASE_URL = "https://api.openweathermap.org/data/2.5/weather"
 
 def get_weather(city_name):
@@ -38,3 +38,4 @@ def main():
         get_weather(city)
 
 main()
+
